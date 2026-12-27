@@ -35,3 +35,7 @@ The optional Matplotlib helper in `scientific-plotting` requires NumPy and Matpl
 ```bash
 pip install numpy matplotlib
 ```
+
+## License
+
+[MIT](LICENSE)
