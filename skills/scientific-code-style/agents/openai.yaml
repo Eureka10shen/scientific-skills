@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Code Style"
+  short_description: "Write, refactor, and review scientific code"
+  default_prompt: "Use $scientific-code-style to review this scientific code with scientific correctness first."
